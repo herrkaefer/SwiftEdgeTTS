@@ -1,0 +1,19 @@
+Building for debugging...
+Build complete! (0.29 sec)
+Test Suite 'Selected tests' started at 2026-12-15 14:07:08.843.
+Test Suite 'SwiftEdgeTTSTests.xctest' started at 2026-12-15 14:07:08.845.
+Test Suite 'SwiftEdgeTTSTests.xctest' passed at 2026-12-15 14:07:08.845.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-15 14:07:08.845.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-15 14:07:08.886.
+Test Suite 'EdgeSpeakTests.xctest' started at 2026-12-15 14:07:08.887.
+Test Suite 'PlaybackTests' started at 2026-12-15 14:07:08.887.
+Test Case '-[EdgeSpeakTests.PlaybackTests testFastFragmentedInputWaitsForRealPlayback]' started.
+Test Case '-[EdgeSpeakTests.PlaybackTests testFastFragmentedInputWaitsForRealPlayback]' passed (1.367 seconds).
+Test Suite 'PlaybackTests' passed at 2026-12-15 14:07:10.254.
+	 Executed 1 test, with 0 failures (0 unexpected) in 1.367 (1.367) seconds
+Test Suite 'EdgeSpeakTests.xctest' passed at 2026-12-15 14:07:10.254.
+	 Executed 1 test, with 0 failures (0 unexpected) in 1.367 (1.367) seconds
+Test Suite 'Selected tests' passed at 2026-12-15 14:07:10.254.
+	 Executed 1 test, with 0 failures (0 unexpected) in 1.367 (1.368) seconds

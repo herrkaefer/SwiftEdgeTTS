@@ -1,0 +1,138 @@
+Building for debugging...
+[2 / 21] SwiftEdgeTTS
+[4 / 23] SwiftEdgeTTS
+[10 / 28] EdgeSpeak
+[14 / 32] EdgeSpeak
+[19 / 36] SwiftEdgeTTS
+[24 / 35] edge-speak-product
+[31 / 39] SwiftEdgeTTSTests-product
+[38 / 42] SwiftEdgeTTSTests-product
+[38 / 42] EdgeSpeakTests-product
+[42 / 46] SwiftEdgeTTSTests-product
+Build complete! (2.38 sec)
+Test Suite 'All tests' started at 2026-12-15 14:01:40.270.
+Test Suite 'SwiftEdgeTTSTests.xctest' started at 2026-12-15 14:01:40.271.
+Test Suite 'EdgeTTSServiceTests' started at 2026-12-15 14:01:40.271.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testGetAvailableVoices]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testGetAvailableVoices]' passed (0.425 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testGetVoicesFiltersByLanguage]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testGetVoicesFiltersByLanguage]' passed (0.603 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeCanonicalVoiceIdentifier]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeCanonicalVoiceIdentifier]' passed (0.387 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseMandarin]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseMandarin]' passed (0.382 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseTraditional]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseTraditional]' passed (0.480 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeEmptyText]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeEmptyText]' passed (0.000 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeFrench]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeFrench]' passed (0.437 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeGerman]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeGerman]' passed (0.453 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeItalian]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeItalian]' passed (0.469 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeJapanese]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeJapanese]' passed (0.706 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeKorean]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeKorean]' passed (0.570 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleTexts]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleTexts]' passed (1.518 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithDifferentLanguages]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithDifferentLanguages]' passed (2.107 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithEmptyArray]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithEmptyArray]' passed (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithProsodyParameters]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithProsodyParameters]' passed (1.367 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizePortuguese]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizePortuguese]' passed (0.407 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeRussian]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeRussian]' passed (7.004 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeSpanish]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeSpanish]' passed (0.438 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeText]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeText]' passed (0.447 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithAllProsodyParameters]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithAllProsodyParameters]' passed (0.514 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithEmoji]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithEmoji]' passed (0.518 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithEmptyVoice]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithEmptyVoice]' passed (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithInvalidVoice]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithInvalidVoice]' passed (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithPitch]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithPitch]' passed (0.426 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithRate]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithRate]' passed (0.563 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithSpecialCharacters]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithSpecialCharacters]' passed (0.459 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithVolume]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithVolume]' passed (0.526 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithWhitespaceOnly]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithWhitespaceOnly]' passed (0.002 seconds).
+Test Suite 'EdgeTTSServiceTests' passed at 2026-12-15 14:02:01.485.
+	 Executed 28 tests, with 0 failures (0 unexpected) in 21.209 (21.214) seconds
+Test Suite 'PreparationTests' started at 2026-12-15 14:02:01.485.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testConsumedSocketIsNotClosedByOldExpiry]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testConsumedSocketIsNotClosedByOldExpiry]' passed (0.087 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testDiscardClosesUnusedSocketAndAllowsNewPreparation]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testDiscardClosesUnusedSocketAndAllowsNewPreparation]' passed (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testExpiredPreparationIsNotConsumed]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testExpiredPreparationIsNotConsumed]' passed (0.082 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLiveCancellationAfterPreparationDoesNotDeliverAudio]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLiveCancellationAfterPreparationDoesNotDeliverAudio]' passed (0.257 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLiveClosedPreparedSocketFallsBackBeforeAudio]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLiveClosedPreparedSocketFallsBackBeforeAudio]' passed (0.752 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLivePreparedConsumerFailureIsNotReplayed]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLivePreparedConsumerFailureIsNotReplayed]' passed (0.449 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLivePreparedThenFreshStreamAndExplicitDiscard]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLivePreparedThenFreshStreamAndExplicitDiscard]' passed (2.365 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testPreparationIsSharedAndTakenExactlyOnce]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testPreparationIsSharedAndTakenExactlyOnce]' passed (0.000 seconds).
+Test Suite 'PreparationTests' passed at 2026-12-15 14:02:05.481.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 3.994 (3.996) seconds
+Test Suite 'ProtocolTests' started at 2026-12-15 14:02:05.481.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testBinaryAudioDoesNotStripCRLF]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testBinaryAudioDoesNotStripCRLF]' passed (0.000 seconds).
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testSignatureWindowAndFormat]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testSignatureWindowAndFormat]' passed (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testStreamValidationAndCancellation]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testStreamValidationAndCancellation]' passed (0.000 seconds).
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testTextChunkingPreservesUnicodeAndEntities]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testTextChunkingPreservesUnicodeAndEntities]' passed (0.009 seconds).
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testVoiceCatalogDecodingAndGrouping]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testVoiceCatalogDecodingAndGrouping]' passed (0.000 seconds).
+Test Suite 'ProtocolTests' passed at 2026-12-15 14:02:05.491.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.010 (0.010) seconds
+Test Suite 'SwiftEdgeTTSTests.xctest' passed at 2026-12-15 14:02:05.491.
+	 Executed 41 tests, with 0 failures (0 unexpected) in 25.214 (25.221) seconds
+Test Suite 'All tests' passed at 2026-12-15 14:02:05.491.
+	 Executed 41 tests, with 0 failures (0 unexpected) in 25.214 (25.222) seconds
+Test Suite 'All tests' started at 2026-12-15 14:02:05.569.
+Test Suite 'EdgeSpeakTests.xctest' started at 2026-12-15 14:02:05.569.
+Test Suite 'OptionsTests' started at 2026-12-15 14:02:05.569.
+Test Case '-[EdgeSpeakTests.OptionsTests testDefaultsAndText]' started.
+Test Case '-[EdgeSpeakTests.OptionsTests testDefaultsAndText]' passed (0.001 seconds).
+Test Case '-[EdgeSpeakTests.OptionsTests testNegativeRateAndLiteralOptions]' started.
+Test Case '-[EdgeSpeakTests.OptionsTests testNegativeRateAndLiteralOptions]' passed (0.000 seconds).
+Test Case '-[EdgeSpeakTests.OptionsTests testRejectsInvalidOptions]' started.
+Test Case '-[EdgeSpeakTests.OptionsTests testRejectsInvalidOptions]' passed (0.000 seconds).
+Test Suite 'OptionsTests' passed at 2026-12-15 14:02:05.570.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'PlaybackTests' started at 2026-12-15 14:02:05.570.
+Test Case '-[EdgeSpeakTests.PlaybackTests testFastFragmentedInputWaitsForRealPlayback]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Tests/EdgeSpeakTests/PlaybackTests.swift:8: -[EdgeSpeakTests.PlaybackTests testFastFragmentedInputWaitsForRealPlayback] : Test skipped - Requires an available audio output; set EDGE_SPEAK_PLAYBACK_TESTS=1
+Test Case '-[EdgeSpeakTests.PlaybackTests testFastFragmentedInputWaitsForRealPlayback]' skipped (0.001 seconds).
+Test Suite 'PlaybackTests' passed at 2026-12-15 14:02:05.571.
+	 Executed 1 test, with 1 test skipped and 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'EdgeSpeakTests.xctest' passed at 2026-12-15 14:02:05.571.
+	 Executed 4 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'All tests' passed at 2026-12-15 14:02:05.571.
+	 Executed 4 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.001 (0.003) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

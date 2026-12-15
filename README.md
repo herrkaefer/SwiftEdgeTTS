@@ -70,6 +70,19 @@ try await service.stream(text: "你好，世界。", voice: "zh-CN-XiaoxiaoNeura
 
 `stream` is an additive method on `EdgeTTSService`; existing implementations of `EdgeTTSClient` do not need to change. Cancellation closes the WebSocket. Audio already played cannot be undone if the service subsequently fails; failures still propagate and the CLI exits unsuccessfully. There is no automatic replay of partially received speech.
 
+### Prepare a connection before submission
+
+```swift
+let service = EdgeTTSService() // Retain the same instance for preparation and streaming.
+try? await service.prepareConnection() // For example, when a text input opens.
+// Later, after the user submits:
+try await service.stream(text: submittedText, voice: "zh-CN-XiaoxiaoNeural") { bytes in
+    consume(bytes)
+}
+```
+
+Preparation opens one WebSocket and sends audio configuration only. It sends no draft text or synthesis request. The reservation is single-use, shared by concurrent preparation calls, and expires after 15 seconds. A stream can consume it while preparation is still in progress. Further streams open their own connections. A failed or closed prepared socket falls back to a fresh connection only before any audio has been delivered. `await service.cancelPreparedConnection()` discards unused preparation without stopping an active stream. Preparation is optional; existing callers retain the cold connection path.
+
 ### Current voices
 
 ```swift
@@ -95,7 +108,8 @@ Each receive has a 30-second timeout; requests have a 60-second connection/reque
 
 ```sh
 swift test
-swift test --filter 'ProtocolTests|OptionsTests'
+swift test --filter 'ProtocolTests|PreparationTests|OptionsTests'
+EDGE_TTS_LIVE_TESTS=1 swift test --filter PreparationTests
 EDGE_SPEAK_PLAYBACK_TESTS=1 swift test --filter PlaybackTests
 swift build -c release
 ```

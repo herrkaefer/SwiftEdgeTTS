@@ -5,10 +5,45 @@ import Foundation
 @available(macOS 12.0, iOS 15.0, *)
 public final class EdgeTTSService: EdgeTTSClient {
 
+    private let preparedConnection: PreparedWebSocket
+
+    /// Open one connection ahead of submission. Sends configuration only, never text.
+    /// Single-use; expires after 15 seconds. Failure is optional: stream falls back to a fresh connection.
+    public func prepareConnection() async throws {
+        try Task.checkCancellation()
+        let pending = await preparedConnection.prepare { [self] in
+            let socket = try await makeWebSocket()
+            return try await withTaskCancellationHandler(operation: {
+                do {
+                    try Task.checkCancellation()
+                    try await sendSpeechConfig(on: socket)
+                    try Task.checkCancellation()
+                    return socket
+                } catch {
+                    socket.cancel(with: .goingAway, reason: nil)
+                    throw error
+                }
+            }, onCancel: { socket.cancel(with: .goingAway, reason: nil) })
+        }
+        _ = try await pending.value
+        try Task.checkCancellation()
+    }
+
+    /// Discard unused preparation; does not interrupt an active stream.
+    public func cancelPreparedConnection() async {
+        await preparedConnection.discard()
+    }
+
     private let session: URLSession
 
     public init(session: URLSession = .shared) {
         self.session = session
+        self.preparedConnection = PreparedWebSocket()
+    }
+
+    init(session: URLSession, preparedConnection: PreparedWebSocket) {
+        self.session = session
+        self.preparedConnection = preparedConnection
     }
 
     private actor Clock {
@@ -213,10 +248,7 @@ public final class EdgeTTSService: EdgeTTSClient {
         return chunks
     }
 
-    private func synthesizeViaWebSocket(text: String, voice: String, rate: String?, volume: String?, pitch: String?,
-                                       retryClock: Bool, onAudio: (Data) async throws -> Void) async throws {
-        let ssml = createSSML(text: text, voice: voice, rate: rate, volume: volume, pitch: pitch)
-
+    private func makeWebSocket() async throws -> URLSessionWebSocketTask {
         let connectionId = UUID().uuidString.replacingOccurrences(of: "-", with: "")
         var components = URLComponents(string: Self.synthesizeBaseURL)!
         components.queryItems = [
@@ -242,11 +274,37 @@ public final class EdgeTTSService: EdgeTTSClient {
 
         let task = session.webSocketTask(with: request)
         task.resume()
+        return task
+    }
+
+    private func synthesizeViaWebSocket(text: String, voice: String, rate: String?, volume: String?, pitch: String?,
+                                       retryClock: Bool, allowPrepared: Bool = true, onAudio: (Data) async throws -> Void) async throws {
+        let ssml = createSSML(text: text, voice: voice, rate: rate, volume: volume, pitch: pitch)
+
+        let pending = allowPrepared ? await preparedConnection.take() : nil
+        let task: URLSessionWebSocketTask
+        do {
+            if let pending {
+                task = try await withTaskCancellationHandler(operation: {
+                    try await pending.value
+                }, onCancel: { pending.cancel() })
+            } else {
+                task = try await makeWebSocket()
+            }
+        } catch {
+            if Task.isCancelled { throw CancellationError() }
+            guard pending != nil else { throw EdgeTTSError.networkError(error) }
+            // A failed warmup has sent no synthesis text, so a fresh attempt is safe.
+            try await synthesizeViaWebSocket(text: text, voice: voice, rate: rate, volume: volume,
+                pitch: pitch, retryClock: retryClock, allowPrepared: false, onAudio: onAudio)
+            return
+        }
         defer { task.cancel(with: .goingAway, reason: nil) }
         var receivedAudio = false
         try await withTaskCancellationHandler(operation: {
         do {
-            try await sendSpeechConfig(on: task)
+            try Task.checkCancellation()
+            if pending == nil { try await sendSpeechConfig(on: task) }
             try await sendSSML(ssml, on: task)
 
 
@@ -290,6 +348,12 @@ public final class EdgeTTSService: EdgeTTSClient {
                 await Self.clock.set(serverDate.timeIntervalSinceNow)
                 try await synthesizeViaWebSocket(text: text, voice: voice, rate: rate, volume: volume, pitch: pitch,
                                                 retryClock: false, onAudio: onAudio)
+                return
+            }
+            if pending != nil, !receivedAudio {
+                // A server may close an idle prepared socket. Never retry after audio delivery.
+                try await synthesizeViaWebSocket(text: text, voice: voice, rate: rate, volume: volume,
+                    pitch: pitch, retryClock: retryClock, allowPrepared: false, onAudio: onAudio)
                 return
             }
             if let error = error as? EdgeTTSError { throw error }
