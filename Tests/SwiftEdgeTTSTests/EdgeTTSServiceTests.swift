@@ -105,18 +105,17 @@ final class EdgeTTSServiceTests: XCTestCase {
         let invalidVoice = "invalid-voice-name"
         let outputURL = tempDirectory.appendingPathComponent("test.mp3")
 
-        // This might succeed or fail depending on Edge-TTS API behavior
-        // We just want to ensure it doesn't crash
         do {
-            _ = try await service.synthesize(
-                text: text,
-                voice: invalidVoice,
-                outputURL: outputURL
-            )
-        } catch {
-            // Expected to potentially fail with invalid voice
-            XCTAssertTrue(error is EdgeTTSError, "Should throw EdgeTTSError")
+            _ = try await service.synthesize(text: text, voice: invalidVoice, outputURL: outputURL)
+            XCTFail("Invalid voice must be rejected")
+        } catch EdgeTTSError.invalidVoice {
         }
+    }
+
+    func testSynthesizeCanonicalVoiceIdentifier() async throws {
+        let output = tempDirectory.appendingPathComponent("canonical.mp3")
+        _ = try await service.synthesize(text: "你好，世界。", voice: "Microsoft Server Speech Text to Speech Voice (zh-CN, XiaoxiaoNeural)", outputURL: output)
+        XCTAssertGreaterThan(try Data(contentsOf: output).count, 0)
     }
 
     func testSynthesizeEmptyText() async throws {
@@ -305,17 +304,13 @@ final class EdgeTTSServiceTests: XCTestCase {
         let outputURL = tempDirectory.appendingPathComponent("special_chars.mp3")
 
         // Should handle special characters without crashing
-        do {
-            let resultURL = try await service.synthesize(
-                text: text,
-                voice: voice,
-                outputURL: outputURL
-            )
-            XCTAssertTrue(FileManager.default.fileExists(atPath: resultURL.path), "Should handle special characters")
-        } catch {
-            // Some special characters might cause issues, but shouldn't crash
-            XCTAssertTrue(error is EdgeTTSError, "Should throw EdgeTTSError if it fails")
-        }
+        let resultURL = try await service.synthesize(
+            text: text,
+            voice: voice,
+            outputURL: outputURL
+        )
+        XCTAssertTrue(FileManager.default.fileExists(atPath: resultURL.path), "Should handle special characters")
+
     }
 
     func testSynthesizeWithEmoji() async throws {
@@ -324,17 +319,13 @@ final class EdgeTTSServiceTests: XCTestCase {
         let outputURL = tempDirectory.appendingPathComponent("emoji.mp3")
 
         // Should handle emoji gracefully
-        do {
-            let resultURL = try await service.synthesize(
-                text: text,
-                voice: voice,
-                outputURL: outputURL
-            )
-            XCTAssertTrue(FileManager.default.fileExists(atPath: resultURL.path), "Should handle emoji")
-        } catch {
-            // Emoji might not be supported, but shouldn't crash
-            XCTAssertTrue(error is EdgeTTSError, "Should throw EdgeTTSError if it fails")
-        }
+        let resultURL = try await service.synthesize(
+            text: text,
+            voice: voice,
+            outputURL: outputURL
+        )
+        XCTAssertTrue(FileManager.default.fileExists(atPath: resultURL.path), "Should handle emoji")
+
     }
 
     func testSynthesizeWithWhitespaceOnly() async throws {

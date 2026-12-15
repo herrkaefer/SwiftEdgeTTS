@@ -14,6 +14,7 @@ let package = Package(
         .library(
             name: "SwiftEdgeTTS",
             targets: ["SwiftEdgeTTS"]),
+        .executable(name: "edge-speak", targets: ["EdgeSpeak"]),
     ],
     dependencies: [
         // Dependencies declare other packages that this package depends on.
@@ -24,6 +25,8 @@ let package = Package(
         .target(
             name: "SwiftEdgeTTS",
             dependencies: []),
+        .executableTarget(name: "EdgeSpeak", dependencies: ["SwiftEdgeTTS"]),
+        .testTarget(name: "EdgeSpeakTests", dependencies: ["EdgeSpeak"], resources: [.copy("Fixtures")]),
         .testTarget(
             name: "SwiftEdgeTTSTests",
             dependencies: ["SwiftEdgeTTS"]

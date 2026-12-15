@@ -1,0 +1,23 @@
+Building for debugging...
+[Using on-disk description]
+Build complete! (0.29 sec)
+Test Suite 'Selected tests' started at 2026-12-15 11:38:59.367.
+Test Suite 'SwiftEdgeTTSTests.xctest' started at 2026-12-15 11:38:59.368.
+Test Suite 'EdgeTTSServiceTests' started at 2026-12-15 11:38:59.368.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeRussian]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:91: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeRussian] : failed: caught error: "networkError(Error Domain=NSPOSIXErrorDomain Code=54 "Connection reset by peer" UserInfo={NSDescription=Connection reset by peer})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeRussian]' failed (2.767 seconds).
+Test Suite 'EdgeTTSServiceTests' failed at 2026-12-15 11:39:02.135.
+	 Executed 1 test, with 1 failure (1 unexpected) in 2.767 (2.767) seconds
+Test Suite 'SwiftEdgeTTSTests.xctest' failed at 2026-12-15 11:39:02.135.
+	 Executed 1 test, with 1 failure (1 unexpected) in 2.767 (2.767) seconds
+Test Suite 'Selected tests' failed at 2026-12-15 11:39:02.135.
+	 Executed 1 test, with 1 failure (1 unexpected) in 2.767 (2.768) seconds
+Test Suite 'Selected tests' started at 2026-12-15 11:39:02.200.
+Test Suite 'EdgeSpeakTests.xctest' started at 2026-12-15 11:39:02.201.
+Test Suite 'EdgeSpeakTests.xctest' passed at 2026-12-15 11:39:02.201.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-15 11:39:02.201.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Note: Some test targets reported failures:
+  - SwiftEdgeTTSTests (XCTest)

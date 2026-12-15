@@ -1,0 +1,120 @@
+Building for debugging...
+[Pre-planning 1 / 98]
+[Planning deferred tasks]
+[28 / 52]
+[29 / 53] SwiftEdgeTTS
+[39 / 93]
+[41 / 93]
+[47 / 93]
+[49 / 93]
+[53 / 93]
+[55 / 93]
+[58 / 93]
+[62 / 93]
+[63 / 93]
+[64 / 93]
+[65 / 93]
+[69 / 93] SwiftEdgeTTS
+[77 / 93] SwiftEdgeTTS
+[79 / 93] SwiftEdgeTTS
+[83 / 94] SwiftEdgeTTSTests-product
+[97 / 128]
+[102 / 128]
+[104 / 128]
+[105 / 128]
+[107 / 128]
+[110 / 128]
+[113 / 128]
+[114 / 128]
+[117 / 128] SwiftEdgeTTSTests-product
+[122 / 128] SwiftEdgeTTSTests-product
+[124 / 128] SwiftEdgeTTSTests-product
+[128 / 128] SwiftEdgeTTSTests-product
+Build complete! (19.88 sec)
+Test Suite 'All tests' started at 2026-12-15 11:13:51.743.
+Test Suite 'SwiftEdgeTTSTests.xctest' started at 2026-12-15 11:13:51.745.
+Test Suite 'EdgeTTSServiceTests' started at 2026-12-15 11:13:51.745.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testGetAvailableVoices]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testGetAvailableVoices]' passed (0.008 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testGetVoicesFiltersByLanguage]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testGetVoicesFiltersByLanguage]' passed (0.002 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseMandarin]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseMandarin] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=05F9060F91914EAB8F1F95B87485BDF5, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=05F9060F91914EAB8F1F95B87485BDF5, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseMandarin]' failed (0.391 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseTraditional]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseTraditional] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=3AF4BCA2C39D4636ABB8F43AB4EC57CA, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=3AF4BCA2C39D4636ABB8F43AB4EC57CA, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeChineseTraditional]' failed (0.147 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeEmptyText]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeEmptyText]' passed (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeFrench]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeFrench] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=419D99F6D5B148E99EC81B61E26A80C6, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=419D99F6D5B148E99EC81B61E26A80C6, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeFrench]' failed (0.142 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeGerman]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeGerman] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=B3079279440F47D488BA9CB53E7F19F9, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=B3079279440F47D488BA9CB53E7F19F9, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeGerman]' failed (0.131 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeItalian]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeItalian] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=986025E96DAA4C20A55F5FA518AA19EF, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=986025E96DAA4C20A55F5FA518AA19EF, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeItalian]' failed (0.200 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeJapanese]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeJapanese] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=5A687559C58F4295B447A01342F71499, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=5A687559C58F4295B447A01342F71499, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeJapanese]' failed (0.123 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeKorean]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeKorean] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=72E8D215311E49D4ACE967DC393F7BE7, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=72E8D215311E49D4ACE967DC393F7BE7, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeKorean]' failed (0.140 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleTexts]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Tests/SwiftEdgeTTSTests/EdgeTTSServiceTests.swift:100: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleTexts] : XCTAssertGreaterThanOrEqual failed: ("0") is less than ("3") - Should create at least one audio file per text
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleTexts]' failed (0.361 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithDifferentLanguages]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithDifferentLanguages] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=B6399B40487F4A8A92D1A734F91F6290, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=B6399B40487F4A8A92D1A734F91F6290, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithDifferentLanguages]' failed (0.149 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithEmptyArray]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithEmptyArray]' passed (0.002 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithProsodyParameters]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Tests/SwiftEdgeTTSTests/EdgeTTSServiceTests.swift:514: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithProsodyParameters] : XCTAssertGreaterThanOrEqual failed: ("0") is less than ("3") - Should create at least one audio file per text
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeMultipleWithProsodyParameters]' failed (0.392 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizePortuguese]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizePortuguese] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=8F7357B6FB324C6FA15E6FF2AB5DF355, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=8F7357B6FB324C6FA15E6FF2AB5DF355, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizePortuguese]' failed (0.128 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeRussian]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeRussian] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=67FBA28BD4A1423BA59DF4B02449655B, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=67FBA28BD4A1423BA59DF4B02449655B, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeRussian]' failed (0.129 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeSpanish]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeSpanish] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=3388A78E4F2D4320958B9ACA41C439E8, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=3388A78E4F2D4320958B9ACA41C439E8, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeSpanish]' failed (0.128 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeText]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeText] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=9EF2B1E090594883B1B217BE5D877688, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=9EF2B1E090594883B1B217BE5D877688, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeText]' failed (0.168 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithAllProsodyParameters]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithAllProsodyParameters] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=BD4C9441CD67441C8B46D03D859B7AA4, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=BD4C9441CD67441C8B46D03D859B7AA4, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithAllProsodyParameters]' failed (0.119 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithEmoji]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithEmoji]' passed (0.136 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithEmptyVoice]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithEmptyVoice]' passed (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithInvalidVoice]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithInvalidVoice]' passed (0.159 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithPitch]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithPitch] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=D21B200C2F5744F79BFF2ACCC14EFC3A, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=D21B200C2F5744F79BFF2ACCC14EFC3A, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithPitch]' failed (0.144 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithRate]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithRate] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=820D70D50A6E433082A9C08723541E9E, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=820D70D50A6E433082A9C08723541E9E, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithRate]' failed (0.126 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithSpecialCharacters]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithSpecialCharacters]' passed (0.124 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithVolume]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Sources/SwiftEdgeTTS/EdgeTTSService.swift:174: error: -[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithVolume] : failed: caught error: "networkError(Error Domain=NSURLErrorDomain Code=-1011 "There was a bad response from the server." UserInfo={NSErrorFailingURLStringKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=77EB69F292154D209F62CD4B96769E4A, NSErrorFailingURLKey=wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=D7839B1D97024851E62302654FD6E8DF1A5EA912B8DC0946A9ACEC6705A75432&Sec-MS-GEC-Version=1-143.0.3650.75&ConnectionId=77EB69F292154D209F62CD4B96769E4A, _NSURLErrorWebSocketHandshakeFailureReasonKey=0, NSLocalizedDescription=There was a bad response from the server.})"
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithVolume]' failed (0.177 seconds).
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithWhitespaceOnly]' started.
+Test Case '-[SwiftEdgeTTSTests.EdgeTTSServiceTests testSynthesizeWithWhitespaceOnly]' passed (0.001 seconds).
+Test Suite 'EdgeTTSServiceTests' failed at 2026-12-15 11:13:55.477.
+	 Executed 27 tests, with 18 failures (16 unexpected) in 3.729 (3.732) seconds
+Test Suite 'SwiftEdgeTTSTests.xctest' failed at 2026-12-15 11:13:55.477.
+	 Executed 27 tests, with 18 failures (16 unexpected) in 3.729 (3.732) seconds
+Test Suite 'All tests' failed at 2026-12-15 11:13:55.477.
+	 Executed 27 tests, with 18 failures (16 unexpected) in 3.729 (3.735) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+Note: Some test targets reported failures:
+  - SwiftEdgeTTSTests (XCTest)

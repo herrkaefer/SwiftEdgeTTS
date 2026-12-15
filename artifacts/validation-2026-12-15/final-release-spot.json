@@ -1,0 +1,24 @@
+{
+  "case": "final-release-spot",
+  "exitCode": 0,
+  "wallSeconds": 4.405749832978472,
+  "stderr": "{\"audioBytes\":20448,\"audioSeconds\":3.4080000000000026,\"commandEntryToFirstSignalSeconds\":0.8777262915391475,\"entryHostSeconds\":572841.02615387505,\"firstAudioByteSeconds\":0.45127287495415658,\"firstDecodedPacketSeconds\":0.53089633292984217,\"firstSignalHostSeconds\":572841.90388016659,\"firstSignalSeconds\":0.87741795857436955,\"inputReadySeconds\":0.00030833296477794647,\"observationEndSeconds\":4.1962171249324456,\"playbackCompleteSeconds\":4.1962171249324456,\"queueStartedSeconds\":0.58100316696800292,\"receiveCompleteSeconds\":0.58518516703043133,\"signalMeasurement\":\"output-host-timestamp\",\"success\":true}\n",
+  "metrics": {
+    "audioBytes": 20448,
+    "audioSeconds": 3.4080000000000026,
+    "commandEntryToFirstSignalSeconds": 0.8777262915391475,
+    "entryHostSeconds": 572841.026153875,
+    "firstAudioByteSeconds": 0.4512728749541566,
+    "firstDecodedPacketSeconds": 0.5308963329298422,
+    "firstSignalHostSeconds": 572841.9038801666,
+    "firstSignalSeconds": 0.8774179585743695,
+    "inputReadySeconds": 0.00030833296477794647,
+    "observationEndSeconds": 4.196217124932446,
+    "playbackCompleteSeconds": 4.196217124932446,
+    "queueStartedSeconds": 0.5810031669680029,
+    "receiveCompleteSeconds": 0.5851851670304313,
+    "signalMeasurement": "output-host-timestamp",
+    "success": true
+  },
+  "launchToFirstSignalSeconds": 1.055858583538793
+}

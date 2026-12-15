@@ -1,0 +1,68 @@
+[
+  {
+    "case": "zh-args-1",
+    "exitCode": 0,
+    "wallSeconds": 4.254230041988194,
+    "stderr": "{\"audioBytes\":20016,\"audioSeconds\":3.3360000000000025,\"commandEntryToFirstSignalSeconds\":0.80011866742279381,\"entryHostSeconds\":571986.86223541596,\"firstAudioByteSeconds\":0.43095370789524168,\"firstDecodedPacketSeconds\":0.48449104093015194,\"firstSignalHostSeconds\":571987.66235408338,\"firstSignalSeconds\":0.79984245833475143,\"inputReadySeconds\":0.00027620908804237843,\"playbackCompleteSeconds\":4.062926874961704,\"queueStartedSeconds\":0.53065591596532613,\"receiveCompleteSeconds\":0.64324533299077302,\"signalMeasurement\":\"output-host-timestamp\"}\n",
+    "metrics": {
+      "audioBytes": 20016,
+      "audioSeconds": 3.3360000000000025,
+      "commandEntryToFirstSignalSeconds": 0.8001186674227938,
+      "entryHostSeconds": 571986.862235416,
+      "firstAudioByteSeconds": 0.4309537078952417,
+      "firstDecodedPacketSeconds": 0.48449104093015194,
+      "firstSignalHostSeconds": 571987.6623540834,
+      "firstSignalSeconds": 0.7998424583347514,
+      "inputReadySeconds": 0.0002762090880423784,
+      "playbackCompleteSeconds": 4.062926874961704,
+      "queueStartedSeconds": 0.5306559159653261,
+      "receiveCompleteSeconds": 0.643245332990773,
+      "signalMeasurement": "output-host-timestamp"
+    },
+    "launchToFirstSignalSeconds": 0.9616884173592553
+  },
+  {
+    "case": "zh-stdin-1",
+    "exitCode": 0,
+    "wallSeconds": 5.849655500031076,
+    "stderr": "{\"audioBytes\":29088,\"audioSeconds\":4.8480000000000034,\"commandEntryToFirstSignalSeconds\":1.0147167505929247,\"entryHostSeconds\":571990.96548591601,\"firstAudioByteSeconds\":0.63114895799662918,\"firstDecodedPacketSeconds\":0.68446912500075996,\"firstSignalHostSeconds\":571991.9802026666,\"firstSignalSeconds\":1.0139547915896401,\"inputReadySeconds\":0.00076195900328457355,\"playbackCompleteSeconds\":5.8075732500292361,\"queueStartedSeconds\":0.73008920799475163,\"receiveCompleteSeconds\":2.3626642499584705,\"signalMeasurement\":\"output-host-timestamp\"}\n",
+    "metrics": {
+      "audioBytes": 29088,
+      "audioSeconds": 4.848000000000003,
+      "commandEntryToFirstSignalSeconds": 1.0147167505929247,
+      "entryHostSeconds": 571990.965485916,
+      "firstAudioByteSeconds": 0.6311489579966292,
+      "firstDecodedPacketSeconds": 0.68446912500076,
+      "firstSignalHostSeconds": 571991.9802026666,
+      "firstSignalSeconds": 1.01395479158964,
+      "inputReadySeconds": 0.0007619590032845736,
+      "playbackCompleteSeconds": 5.807573250029236,
+      "queueStartedSeconds": 0.7300892079947516,
+      "receiveCompleteSeconds": 2.3626642499584705,
+      "signalMeasurement": "output-host-timestamp"
+    },
+    "launchToFirstSignalSeconds": 1.0248942086473107
+  },
+  {
+    "case": "en-args-1",
+    "exitCode": 0,
+    "wallSeconds": 5.4202790829585865,
+    "stderr": "{\"audioBytes\":28080,\"audioSeconds\":4.6800000000000033,\"commandEntryToFirstSignalSeconds\":0.72931349999271333,\"entryHostSeconds\":571996.81651404104,\"firstAudioByteSeconds\":0.39063783304300159,\"firstDecodedPacketSeconds\":0.44435945805162191,\"firstSignalHostSeconds\":571997.54582754103,\"firstSignalSeconds\":0.72863554104696959,\"inputReadySeconds\":0.0006779589457437396,\"playbackCompleteSeconds\":5.3752158749848604,\"queueStartedSeconds\":0.4679274579975754,\"receiveCompleteSeconds\":1.9296599579975009,\"signalMeasurement\":\"output-host-timestamp\"}\n",
+    "metrics": {
+      "audioBytes": 28080,
+      "audioSeconds": 4.680000000000003,
+      "commandEntryToFirstSignalSeconds": 0.7293134999927133,
+      "entryHostSeconds": 571996.816514041,
+      "firstAudioByteSeconds": 0.3906378330430016,
+      "firstDecodedPacketSeconds": 0.4443594580516219,
+      "firstSignalHostSeconds": 571997.545827541,
+      "firstSignalSeconds": 0.7286355410469696,
+      "inputReadySeconds": 0.0006779589457437396,
+      "playbackCompleteSeconds": 5.37521587498486,
+      "queueStartedSeconds": 0.4679274579975754,
+      "receiveCompleteSeconds": 1.929659957997501,
+      "signalMeasurement": "output-host-timestamp"
+    },
+    "launchToFirstSignalSeconds": 0.7406233330257237
+  }
+]

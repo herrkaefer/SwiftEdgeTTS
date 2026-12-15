@@ -1,0 +1,4 @@
+HTTP_STATUS Optional(101)
+["durationSeconds": 5.928, "voice": "en-US-JennyNeural", "sample": "en", "text": "Hello. This is a live speech synthesis test of Swift Edge TTS.", "elapsedSeconds": 1.6293120384216309, "bytes": 35568, "peak": 0.83670044, "sampleRate": 24000.0, "channels": 1, "decodedFrames": 142272, "success": true]
+HTTP_STATUS Optional(101)
+["sample": "zh", "voice": "zh-CN-XiaoxiaoNeural", "bytes": 60912, "durationSeconds": 10.152, "sampleRate": 24000.0, "peak": 0.62457275, "elapsedSeconds": 1.052799940109253, "channels": 1, "success": true, "text": "你好。这是 Swift Edge TTS 的实时语音合成测试。我们希望继续使用这个项目，开发命令行朗读工具。", "decodedFrames": 243648]

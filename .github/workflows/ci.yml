@@ -2,50 +2,49 @@ name: CI
 
 on:
   push:
-    branches: [ main ]
-    tags:
-      - '*'
+    branches: [main]
+    tags: ['*']
   pull_request:
-    branches: [ main ]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-  test-macos:
-    name: Test macOS
+  macos:
+    name: macOS offline tests and build
     runs-on: macos-latest
-
     steps:
-    - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
+      - run: swift test --filter 'ProtocolTests|OptionsTests'
+      - run: swift build -c release
 
-    - name: Test on macOS
-      run: swift test --enable-test-discovery
-
-  test-ios:
-    name: Test iOS
+  live:
+    name: Live voices and synthesis (manual)
+    if: github.event_name == 'workflow_dispatch'
     runs-on: macos-latest
-
     steps:
-    - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
+      - run: swift test --filter EdgeTTSServiceTests
 
-    - name: Test on iOS
-      run: swift test --enable-test-discovery
-
-  build:
-    name: Build
+  ios:
+    name: iOS Simulator protocol tests
     runs-on: macos-latest
-
-    strategy:
-      matrix:
-        platform: [macos, ios]
-
     steps:
-    - uses: actions/checkout@v4
-
-    - name: Build for ${{ matrix.platform }}
-      run: |
-        if [ "${{ matrix.platform }}" == "macos" ]; then
-          swift build
-        else
-          # Build ensures iOS compatibility
-          swift build
-        fi
-
+      - uses: actions/checkout@v7.0.1
+      - name: Choose an installed iPhone simulator
+        run: |
+          xcrun simctl list devices available --json > /tmp/simulators.json
+          python3 - <<'PY' >> "$GITHUB_ENV"
+          import json
+          devices = json.load(open('/tmp/simulators.json'))['devices']
+          device = next(d for runtime, entries in devices.items() if '.iOS-' in runtime for d in entries if d['name'].startswith('iPhone'))
+          print('SIMULATOR_ID=' + device['udid'])
+          PY
+      - name: Build and test on iOS
+        run: >-
+          xcodebuild test -scheme SwiftEdgeTTS
+          -destination "platform=iOS Simulator,id=$SIMULATOR_ID"
+          -only-testing:SwiftEdgeTTSTests/ProtocolTests
+          CODE_SIGNING_ALLOWED=NO

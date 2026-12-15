@@ -1,0 +1,33 @@
+{
+  "samples" : [
+    {
+      "bytes" : 35568,
+      "channels" : 1,
+      "decodedFrames" : 142272,
+      "durationSeconds" : 5.9279999999999999,
+      "elapsedSeconds" : 1.6293120384216309,
+      "peak" : 0.836700439453125,
+      "sample" : "en",
+      "sampleRate" : 24000,
+      "success" : true,
+      "text" : "Hello. This is a live speech synthesis test of Swift Edge TTS.",
+      "voice" : "en-US-JennyNeural"
+    },
+    {
+      "bytes" : 60912,
+      "channels" : 1,
+      "decodedFrames" : 243648,
+      "durationSeconds" : 10.151999999999999,
+      "elapsedSeconds" : 1.0527999401092529,
+      "peak" : 0.62457275390625,
+      "sample" : "zh",
+      "sampleRate" : 24000,
+      "success" : true,
+      "text" : "你好。这是 Swift Edge TTS 的实时语音合成测试。我们希望继续使用这个项目，开发命令行朗读工具。",
+      "voice" : "zh-CN-XiaoxiaoNeural"
+    }
+  ],
+  "timestamp" : "2026-12-15T17:37:45Z",
+  "uniqueVoices" : 310,
+  "voiceGroups" : 217
+}
