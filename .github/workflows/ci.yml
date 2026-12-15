@@ -17,7 +17,7 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - run: swift test --filter 'ProtocolTests|OptionsTests'
+      - run: swift test --filter 'ProtocolTests|PreparationTests|OptionsTests'
       - run: swift build -c release
 
   live:
@@ -44,7 +44,8 @@ jobs:
           PY
       - name: Build and test on iOS
         run: >-
-          xcodebuild test -scheme SwiftEdgeTTS
+          xcodebuild test -scheme SwiftEdgeTTS-Package
           -destination "platform=iOS Simulator,id=$SIMULATOR_ID"
           -only-testing:SwiftEdgeTTSTests/ProtocolTests
+          -only-testing:SwiftEdgeTTSTests/PreparationTests
           CODE_SIGNING_ALLOWED=NO

@@ -31,10 +31,10 @@ For latency measurements, launch the built Release executable. `swift run` adds 
 
 ## Library
 
-Swift 5.9+, macOS 12+ and iOS 15+. Public library protocol, voice model, error cases and existing file-synthesis methods remain available. This checkout's maintenance changes are not yet a tagged release; existing remote tags do not contain the new CLI or streaming method. A local package dependency can use:
+Swift 5.9+, macOS 12+ and iOS 15+. Public library protocol, voice model, error cases and existing file-synthesis methods remain available. Version 1.4.0 includes streaming synthesis, connection preparation, and the macOS command-line reader. Add the library with Swift Package Manager:
 
 ```swift
-.package(path: "../SwiftEdgeTTS")
+.package(url: "https://github.com/herrkaefer/SwiftEdgeTTS.git", from: "1.4.0")
 ```
 
 ### Save an MP3
@@ -114,7 +114,7 @@ EDGE_SPEAK_PLAYBACK_TESTS=1 swift test --filter PlaybackTests
 swift build -c release
 ```
 
-The full suite includes live network synthesis; the protocol/options filter is offline. The opt-in playback regression test uses a short MP3 fixture and an actual audio output; it is explicitly skipped by default for headless CI. Positive synthesis tests require success rather than accepting network errors. CI runs deterministic macOS protocol/options tests and the Release build; its iOS job selects an installed simulator and runs protocol tests on an actual iOS destination. A manual workflow run additionally runs the live voice/synthesis suite and reports service/network failures as failures.
+The full suite includes live network synthesis; the protocol/preparation/options filter is offline. The opt-in playback regression test uses a short MP3 fixture and an actual audio output; it is explicitly skipped by default for headless CI. Positive synthesis tests require success rather than accepting network errors. CI runs deterministic macOS protocol/options tests and the Release build; its iOS job selects an installed simulator and runs protocol tests on an actual iOS destination. A manual workflow run additionally runs the live voice/synthesis suite and reports service/network failures as failures.
 
 The protocol was updated from the edge-tts 7.2.7 baseline to the current GEC v2 handshake (`2-143.0.3650.75`), following the [current upstream implementation](https://github.com/rany2/edge-tts/blob/master/src/edge_tts/drm.py). The upstream browser compatibility version is intentionally used rather than guessing the newest installed browser's version. The existing checkout action was upgraded to `v7.0.1`. No external Swift dependencies were added, and no SDK or system components were installed or changed.
 

@@ -1,0 +1,62 @@
+Building for debugging...
+[2 / 24]
+[3 / 25] SwiftEdgeTTS
+[5 / 26] SwiftEdgeTTS
+Build complete! (1.10 sec)
+Test Suite 'Selected tests' started at 2026-12-15 14:43:16.871.
+Test Suite 'SwiftEdgeTTSTests.xctest' started at 2026-12-15 14:43:16.874.
+Test Suite 'PreparationTests' started at 2026-12-15 14:43:16.874.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testConsumedSocketIsNotClosedByOldExpiry]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testConsumedSocketIsNotClosedByOldExpiry]' passed (0.091 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testDiscardClosesUnusedSocketAndAllowsNewPreparation]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testDiscardClosesUnusedSocketAndAllowsNewPreparation]' passed (0.003 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testExpiredPreparationIsNotConsumed]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testExpiredPreparationIsNotConsumed]' passed (0.086 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLiveCancellationAfterPreparationDoesNotDeliverAudio]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Tests/SwiftEdgeTTSTests/PreparationTests.swift:98: -[SwiftEdgeTTSTests.PreparationTests testLiveCancellationAfterPreparationDoesNotDeliverAudio] : Test skipped - Opt-in live connection tests
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLiveCancellationAfterPreparationDoesNotDeliverAudio]' skipped (0.002 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLiveClosedPreparedSocketFallsBackBeforeAudio]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Tests/SwiftEdgeTTSTests/PreparationTests.swift:84: -[SwiftEdgeTTSTests.PreparationTests testLiveClosedPreparedSocketFallsBackBeforeAudio] : Test skipped - Opt-in live connection tests
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLiveClosedPreparedSocketFallsBackBeforeAudio]' skipped (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLivePreparedConsumerFailureIsNotReplayed]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Tests/SwiftEdgeTTSTests/PreparationTests.swift:115: -[SwiftEdgeTTSTests.PreparationTests testLivePreparedConsumerFailureIsNotReplayed] : Test skipped - Opt-in live connection tests
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLivePreparedConsumerFailureIsNotReplayed]' skipped (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLivePreparedThenFreshStreamAndExplicitDiscard]' started.
+/Users/herrkaefer/Projects/github/SwiftEdgeTTS/Tests/SwiftEdgeTTSTests/PreparationTests.swift:66: -[SwiftEdgeTTSTests.PreparationTests testLivePreparedThenFreshStreamAndExplicitDiscard] : Test skipped - Opt-in live connection tests
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testLivePreparedThenFreshStreamAndExplicitDiscard]' skipped (0.000 seconds).
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testPreparationIsSharedAndTakenExactlyOnce]' started.
+Test Case '-[SwiftEdgeTTSTests.PreparationTests testPreparationIsSharedAndTakenExactlyOnce]' passed (0.000 seconds).
+Test Suite 'PreparationTests' passed at 2026-12-15 14:43:17.058.
+	 Executed 8 tests, with 4 tests skipped and 0 failures (0 unexpected) in 0.183 (0.184) seconds
+Test Suite 'ProtocolTests' started at 2026-12-15 14:43:17.058.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testBinaryAudioDoesNotStripCRLF]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testBinaryAudioDoesNotStripCRLF]' passed (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testSignatureWindowAndFormat]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testSignatureWindowAndFormat]' passed (0.001 seconds).
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testStreamValidationAndCancellation]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testStreamValidationAndCancellation]' passed (0.000 seconds).
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testTextChunkingPreservesUnicodeAndEntities]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testTextChunkingPreservesUnicodeAndEntities]' passed (0.008 seconds).
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testVoiceCatalogDecodingAndGrouping]' started.
+Test Case '-[SwiftEdgeTTSTests.ProtocolTests testVoiceCatalogDecodingAndGrouping]' passed (0.001 seconds).
+Test Suite 'ProtocolTests' passed at 2026-12-15 14:43:17.069.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.011 (0.011) seconds
+Test Suite 'SwiftEdgeTTSTests.xctest' passed at 2026-12-15 14:43:17.069.
+	 Executed 13 tests, with 4 tests skipped and 0 failures (0 unexpected) in 0.194 (0.196) seconds
+Test Suite 'Selected tests' passed at 2026-12-15 14:43:17.069.
+	 Executed 13 tests, with 4 tests skipped and 0 failures (0 unexpected) in 0.194 (0.198) seconds
+Test Suite 'Selected tests' started at 2026-12-15 14:43:17.127.
+Test Suite 'EdgeSpeakTests.xctest' started at 2026-12-15 14:43:17.128.
+Test Suite 'OptionsTests' started at 2026-12-15 14:43:17.128.
+Test Case '-[EdgeSpeakTests.OptionsTests testDefaultsAndText]' started.
+Test Case '-[EdgeSpeakTests.OptionsTests testDefaultsAndText]' passed (0.003 seconds).
+Test Case '-[EdgeSpeakTests.OptionsTests testNegativeRateAndLiteralOptions]' started.
+Test Case '-[EdgeSpeakTests.OptionsTests testNegativeRateAndLiteralOptions]' passed (0.001 seconds).
+Test Case '-[EdgeSpeakTests.OptionsTests testRejectsInvalidOptions]' started.
+Test Case '-[EdgeSpeakTests.OptionsTests testRejectsInvalidOptions]' passed (0.001 seconds).
+Test Suite 'OptionsTests' passed at 2026-12-15 14:43:17.133.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'EdgeSpeakTests.xctest' passed at 2026-12-15 14:43:17.133.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'Selected tests' passed at 2026-12-15 14:43:17.133.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
